@@ -1,0 +1,61 @@
+:root {
+  --fundo-principal: #f5f6fa;
+  --cabecalho: #0f172a;
+  --cabecalho-texto: #e2e8f0;
+  --rodape: #1e293b;
+  --rodape-texto: #cbd5e1;
+  --catalogado: #64748b;
+  --analise: #b45309;
+  --exposicao: #166534;
+}
+
+.app-bg {
+  background: linear-gradient(180deg, #eef2ff 0%, var(--fundo-principal) 45%);
+}
+
+.app-header {
+  background-color: var(--cabecalho);
+  color: var(--cabecalho-texto);
+}
+
+.app-header .text-secondary {
+  color: #94a3b8 !important;
+}
+
+.metric-value {
+  font-size: 1.55rem;
+  font-weight: 700;
+}
+
+.text-catalogado {
+  color: var(--catalogado);
+}
+
+.text-analise {
+  color: var(--analise);
+}
+
+.text-exposicao {
+  color: var(--exposicao);
+}
+
+.status-catalogado {
+  border-left: 6px solid #64748b;
+}
+
+.status-analise {
+  border-left: 6px solid #f59e0b;
+}
+
+.status-exposicao {
+  border-left: 6px solid #22c55e;
+}
+
+.app-footer {
+  background-color: var(--rodape);
+  color: var(--rodape-texto);
+}
+
+.app-footer address {
+  font-style: normal;
+}

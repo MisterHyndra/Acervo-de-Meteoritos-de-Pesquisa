@@ -1,0 +1,62 @@
+import {
+  RISCO_OXIDACAO,
+  STATUS_METEORITO,
+  type IMeteorito,
+} from '../types/meteorito'
+
+export const meteoritosIniciais: IMeteorito[] = [
+  {
+    id: 1,
+    nome: 'Aletai Fragmento 12',
+    localQueda: 'Xinjiang, China',
+    anoQueda: 1898,
+    massaKg: 24.6,
+    riscoOxidacao: RISCO_OXIDACAO.MEDIO,
+    status: STATUS_METEORITO.CATALOGADO,
+  },
+  {
+    id: 2,
+    nome: 'NWA 13876',
+    localQueda: 'Sahara Ocidental',
+    anoQueda: 2020,
+    massaKg: 7.2,
+    riscoOxidacao: RISCO_OXIDACAO.BAIXO,
+    status: STATUS_METEORITO.EM_ANALISE,
+  },
+  {
+    id: 3,
+    nome: 'Santa Catharina Corte B',
+    localQueda: 'Santa Catarina, Brasil',
+    anoQueda: 1875,
+    massaKg: 16.1,
+    riscoOxidacao: RISCO_OXIDACAO.ALTO,
+    status: STATUS_METEORITO.CATALOGADO,
+  },
+  {
+    id: 4,
+    nome: 'Muonionalusta Lâmina 04',
+    localQueda: 'Norrbotten, Suécia',
+    anoQueda: 1906,
+    massaKg: 11.9,
+    riscoOxidacao: RISCO_OXIDACAO.MEDIO,
+    status: STATUS_METEORITO.EM_EXPOSICAO,
+  },
+  {
+    id: 5,
+    nome: 'Allan Hills ALH84001',
+    localQueda: 'Antártida',
+    anoQueda: 1984,
+    massaKg: 1.93,
+    riscoOxidacao: RISCO_OXIDACAO.BAIXO,
+    status: STATUS_METEORITO.EM_ANALISE,
+  },
+  {
+    id: 6,
+    nome: 'Chelyabinsk Núcleo C',
+    localQueda: 'Chelyabinsk, Rússia',
+    anoQueda: 2013,
+    massaKg: 33.4,
+    riscoOxidacao: RISCO_OXIDACAO.ALTO,
+    status: STATUS_METEORITO.CATALOGADO,
+  },
+]
